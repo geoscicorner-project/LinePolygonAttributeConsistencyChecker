@@ -1,0 +1,14 @@
+[general]
+name=Line-Polygon Attribute Consistency Checker
+qgisMinimumVersion=3.22
+description=Checks attribute consistency between line and polygon features based on meaningful spatial overlap.
+version=1.0.1
+author=GeosciCorner-Project
+email=geoscicorner@gmail.com
+about=Compares 1 to 4 user-selected attribute pairs between line and polygon layers. Checks meaningful line-polygon overlaps, supports multiple intersecting polygons, ignores line portions outside polygons, and creates a complete check layer plus an error-only layer.
+category=Vector
+icon=icon.png
+tags=line, polygon, attribute, consistency, quality control, vector, spatial validation
+experimental=False
+deprecated=False
+hasProcessingProvider=False
